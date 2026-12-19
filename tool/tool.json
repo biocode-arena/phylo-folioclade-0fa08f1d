@@ -1,0 +1,8 @@
+{
+    "name": "FolioClade",
+    "version": "1.0.0",
+    "execution_profiles": [
+        {"device":"cpu","sequence_type":"dna"},
+        {"device":"cpu","sequence_type":"protein"}
+    ]
+}
